@@ -1931,7 +1931,7 @@ __metadata:
     moment: ^2.31.0
     moment-duration-format: ^2.3.2
     moment-timezone: ^0.6.6
-    mongoose: ^6.13.13
+    mongoose: ^6.13.14
     ms: ^2.1.3
     nanoid: ^3.3.16
     node-spotify-api: ^1.1.1
@@ -3125,9 +3125,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mongoose@npm:^6.13.13":
-  version: 6.13.13
-  resolution: "mongoose@npm:6.13.13"
+"mongoose@npm:^6.13.14":
+  version: 6.13.14
+  resolution: "mongoose@npm:6.13.14"
   dependencies:
     bson: ^4.7.2
     kareem: 2.5.1
@@ -3136,7 +3136,7 @@ __metadata:
     mquery: 4.0.4
     ms: 2.1.3
     sift: 16.0.1
-  checksum: 38fc86f1bfc52f4f9ba557fafbedbd846de24edd4ca9427a3528884f276987f2874a9fea98cee41ce4972cf66c58cf82819741dddf303b427781cfdb07e953db
+  checksum: 7835ad59a91e8b48e27adf276a5e00badfe8502d4c1089c3c3fafdaa2db772346598ea0ec8d166912a93b630d8ec4958c4356f70453d9f93fd9cb1db94756345
   languageName: node
   linkType: hard
 
