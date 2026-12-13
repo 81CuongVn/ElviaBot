@@ -1838,10 +1838,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"discord-api-types@npm:^0.38.62":
-  version: 0.38.62
-  resolution: "discord-api-types@npm:0.38.62"
-  checksum: f08a9b74c0cae114b5c232a55c3f86abf5a18acccf73dd8f1607046055a3bb770ccc86471d73fabdad30b1123877bee852a9a1cb0f5622a7ea1539f5586531f2
+"discord-api-types@npm:^0.38.63":
+  version: 0.38.63
+  resolution: "discord-api-types@npm:0.38.63"
+  checksum: 48f70b8cb073c364def501c860e20fc183e4be3f94a7e98a52e7bc0b216d27970d2ed35c31f746dc3a42807c3d6c5cfab6223891a734b99be4885b59d370dc2c
   languageName: node
   linkType: hard
 
@@ -1916,7 +1916,7 @@ __metadata:
     "@iamtraction/google-translate": ^1.1.2
     axios: ^0.36.0
     colorette: ^2.0.20
-    discord-api-types: ^0.38.62
+    discord-api-types: ^0.38.63
     discord-emoji-convert: ^2.1.2
     discord.js: ^13.17.1
     dotenv: ^16.6.1
