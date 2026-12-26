@@ -1922,7 +1922,7 @@ __metadata:
     dotenv: ^16.6.1
     emoji-regex: ^10.6.0
     eslint: ^8.57.1
-    figlet: ^1.13.0
+    figlet: ^1.13.2
     flip-text: ^1.2.0
     glob: ^8.1.0
     imdb-api: ^4.4.1
@@ -2235,14 +2235,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"figlet@npm:^1.13.0":
-  version: 1.13.0
-  resolution: "figlet@npm:1.13.0"
+"figlet@npm:^1.13.2":
+  version: 1.13.2
+  resolution: "figlet@npm:1.13.2"
   dependencies:
     commander: ^14.0.0
   bin:
     figlet: bin/index.js
-  checksum: 31ca6f89a1c3792298a3aaee547e39bff4e0b730a73216a138591a353d7f90d086f82fc71e78d8d82e6c803638e827ca8a3392818ebdfe8b9d5c0e2f6c90184e
+  checksum: 94f73ddcedfcd1ebeb49d02ec9644200bac76105b58f4c8dd3fd1127dbb98372e5b112e39caf5bd40ae6ddde62c12055171a1ce4b21c3061893c68b390b8d168
   languageName: node
   linkType: hard
 
