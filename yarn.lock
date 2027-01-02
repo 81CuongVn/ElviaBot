@@ -1940,7 +1940,7 @@ __metadata:
     semver: ^7.8.6
     simple-youtube-api: ^5.2.1
     spongemock: ^0.0.8
-    systeminformation: ^5.33.41
+    systeminformation: ^5.33.48
   languageName: unknown
   linkType: soft
 
@@ -3833,12 +3833,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"systeminformation@npm:^5.33.41":
-  version: 5.33.41
-  resolution: "systeminformation@npm:5.33.41"
+"systeminformation@npm:^5.33.48":
+  version: 5.33.48
+  resolution: "systeminformation@npm:5.33.48"
   bin:
     systeminformation: lib/cli.js
-  checksum: e024954bb50a7dd5dec01e30ee8c404bee68642e9b7ddca3c0b62f0b197e226f9d284639507552ce1b511c0cf12c221637bd7712996cd379151b73caf9a26099
+  checksum: 04c47c3ab87c9787ba088ee01b6aa8e582e33d54eeb708175062f549e1dd964fab63995af30e8f51dba9c6e8f7b1a4bd60d0b5a4e3c5319ee0ae4f64afa4165f
   conditions: (os=darwin | os=linux | os=win32 | os=freebsd | os=openbsd | os=netbsd | os=sunos | os=android)
   languageName: node
   linkType: hard
